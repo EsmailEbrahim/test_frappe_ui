@@ -5,3 +5,7 @@
 tags
 node_modules
 __pycache__
+
+# build files
+test_frappe_ui/www/frontend.html
+test_frappe_ui/public/frontend
