@@ -1,0 +1,15 @@
+- cd frappe-bench/
+- bench get-app https://github.com/NagariaHussain/doppio 
+- bench new-app test_frappe_ui
+- bench add-frappe-ui
+- bench new-site test.frappe-ui.com
+- bench --site test.frappe-ui.com install-app test_frappe_ui
+- echo "FIX FILE: 'frappe-bench/apps/test_frappe_ui/frontend/tailwind.config.js'"
+- echo "FIX FILE: 'frappe-bench/apps/test_frappe_ui/frontend/src/index.css'"
+- echo "FIX FILE: 'frappe-bench/apps/test_frappe_ui/frontend/index.html'"
+- echo "ADD: 'test_frappe_ui/www/frontend.html', AND 'test_frappe_ui/public/frontend' TO: 'frappe-bench/apps/test_frappe_ui/.gitignore'"
+- bench build --app test_frappe_ui
+- bench use test.frappe-ui.com
+- bench start
+- git remote add origin https://github.com/EsmailEbrahim/test_frappe_ui.git
+- git push -u origin develop
